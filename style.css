@@ -1,0 +1,11 @@
+:root { --paper: #f2edda; --ink: #212b21; --hot: #b8400a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 Georgia, "Iowan Old Style", serif; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 20px 72px; }
+h1, h2 { font-family: "Helvetica Neue", Arial, sans-serif; font-stretch: condensed; font-weight: 800; line-height: 1.15; }
+h1 { font-size: 42px; margin: 20px 0 12px; }
+h2 { font-size: 22px; margin: 40px 0 6px; padding-top: 14px; border-top: 1.5px solid var(--ink); }
+a { color: var(--hot); }
+svg { display: block; width: 100%; max-width: 300px; height: auto; }
+dt { font-weight: bold; margin-top: 12px; } dd { margin: 0; }
+footer { margin-top: 48px; font-size: 15px; }
